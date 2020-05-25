@@ -22,6 +22,8 @@ report:
 - What are the steps to reproduce the issue?
 - In what environment did you encounter the issue?
 
+Before closing an issue, please ensure that you leave a comment describing the solution that solved that specific issue. This information can be extremely helpful to future contributors of the project.
+
 ## Pull requests
 
 Good pull requests (e.g. patches, improvements, new features) are a fantastic help. They should
