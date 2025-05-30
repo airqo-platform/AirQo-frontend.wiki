@@ -4,7 +4,6 @@
 **Purpose:** Unit-specific onboarding presentation templates for new team members  
 **Target Audience:** Interns, full-time employees, and contractors  
 **Last Updated:** 30th May 2025
-**Document Owner:** Martin Bbaale
 
 ---
 
