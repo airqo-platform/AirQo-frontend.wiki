@@ -531,6 +531,6 @@
 
 **Document Control:**
 - **Version:** 1.0
-- **Next Review Date:** [Insert quarterly review date]
+- **Next Review Date:** 10th June 2025
 - **Approval Required:** Unit heads must approve customizations
-- **Feedback Collection:** Survey new hires after first month for continuous improvement
+- **Feedback Collection:** Survey new hires (interns) after first month for continuous improvement
